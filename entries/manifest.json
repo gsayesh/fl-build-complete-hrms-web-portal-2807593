@@ -1,0 +1,33 @@
+{
+  "entries": [
+    {
+      "html": "entry-1.html",
+      "width": 1600,
+      "height": 1200,
+      "scale": 2,
+      "detail": "entry-1-detail.html",
+      "detail_width": 1600,
+      "detail_height": 2000,
+      "title": "Career Buddha HRMS portal, built and working",
+      "description": "Your four reference screens built as a working HRMS portal in Career Buddha orange (#F26A1B) and deep brown on cream, set in Plus Jakarta Sans. It covers the whole brief: employee records, leave request and approval, attendance with portal and supervisor manual check-in, payslip generation, performance reviews, dashboards, MIS reports with CSV export and lead capture, behind Employee, Supervisor and HR Admin access. Image 1 is the employee dashboard, image 2 the overview, images 3-16 the 14 numbered screens. On award you receive the full source: HTML/CSS/JS front end, PHP 8 REST API with MySQL schema and sample data, every screen as PNG, the logo as SVG, the font list and a README with hosting steps. Unlimited revisions, any change (colour, font, layout, text) delivered within a few hours: rate or comment and I will revise.\nLive demo: {{LIVE_URL}}\nSource code: {{REPO_URL}}",
+      "pdf": false,
+      "more": [
+        "pages/01.png",
+        "pages/02.png",
+        "pages/03.png",
+        "pages/04.png",
+        "pages/05.png",
+        "pages/06.png",
+        "pages/07.png",
+        "pages/08.png",
+        "pages/09.png",
+        "pages/10.png",
+        "pages/11.png",
+        "pages/12.png",
+        "pages/13.png",
+        "pages/14.png"
+      ],
+      "model": "fable"
+    }
+  ]
+}

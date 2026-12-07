@@ -1,0 +1,4 @@
+# Nothing in /server is web-facing except /server/public/index.php
+<IfModule mod_authz_core.c>
+  Require all denied
+</IfModule>
